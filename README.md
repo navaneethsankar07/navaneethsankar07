@@ -16,7 +16,22 @@
 <img  data-importer="image" align="right" height="250" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExOG11eHhhMnptd2xtbzAxZXJnNWRjbHBiem1vY3FtNjI0ZHJudXJ2NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif"  />
 <img width="10" />
 
-<p data-importer="text" align="left">I build full-stack web applications using modern technologies, with a focus on creating reliable and scalable solutions.<br><br>- 💻 Building applications with Django, React, and PostgreSQL<br><br>- 🔧 Developing REST APIs using Django REST Framework<br><br>- ⚡ Working with Redis, Celery, and asynchronous task processing<br><br>- 🏗️ Exploring Microservices, gRPC, and distributed systems<br><br>- 🐳 Learning Docker, CI/CD, and modern deployment workflows<br><br>- 🌱 Continuously learning new technologies and building real-world projects<br><br>- ⌨️ Maintain a typing speed of <b>115+ WPM</b>, supporting efficient development and technical documentation<br><br>- 🎹 Outside of coding, I enjoy playing the keyboard</p>
+<p data-importer="text" align="left">
+I’m a Python Full Stack Developer passionate about building scalable, reliable, and maintainable applications, with a strong interest in backend engineering, system design, and AI integration.<br><br>
+
+- 💻 Building full-stack applications with Django, FastAPI, React, and Next.js<br><br>
+- 🔧 Designing RESTful APIs using Django REST Framework and FastAPI<br><br>
+- 🗄️ Working with PostgreSQL, MongoDB, Redis, and Elasticsearch<br><br>
+- ⚡ Implementing asynchronous task processing with Celery and Redis<br><br>
+- 🏗️ Working with Microservices, gRPC, and Distributed Systems<br><br>
+- 🐳 Containerizing and deploying applications using Docker, Nginx, AWS, and CI/CD pipelines<br><br>
+- 🤖 Integrating Large Language Models (LLMs) into full-stack applications using OpenRouter<br><br>
+- 🌱 Exploring Retrieval-Augmented Generation (RAG), Vector Databases, and Agentic AI<br><br>
+- 🧠 Strengthening my problem-solving skills through Data Structures, Algorithms, and System Design<br><br>
+- ⌨️ Maintaining a typing speed of <b>120+ WPM</b><br><br>
+
+- 🎹 Outside of coding, I enjoy playing the keyboard
+</p>
 
 ###
 
